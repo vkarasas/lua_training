@@ -33,15 +33,12 @@ function menu()
     end
 end
 
-menu()
-
-
 function options() 
     io.write(printTextColored("\nSelect an option: ", colorText))   
     local option = io.read()
-    
+
     if option == "1" then 
-        printTextColored("Getting Started...", colorText);
+        dofile("./1_Getting_Started/getting_started.lua")
     elseif option == "2" then 
         printTextColored("Browse Lesson...", colorText)
     elseif option == "3" then 
@@ -53,4 +50,13 @@ function options()
     end
 end
 
-options()
+
+local running = true
+local hasSelected = false
+while running do 
+    if hasSelected == false then 
+        menu()
+        options()
+        hasSelected = true
+    end
+end
