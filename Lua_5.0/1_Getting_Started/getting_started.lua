@@ -1,4 +1,6 @@
-p = [[
+local title = "1 - Getting Started"
+
+local p = [[
     To keep with the tradition, our first program in Lua just prints "Hello World":
 
         print("Hello World")
@@ -28,4 +30,24 @@ p = [[
     we recommend that you use the stand-alone interpreter (that is, the lua executable) to run your first examples and experiments.
 ]]
 
-print(p)
+print("\n" .. title)
+print("\n" .. p)
+
+local isRunning = true
+while isRunning  do 
+
+    print("\nFor navigation type: [n]next or [p]previous")
+    io.write("\nSelect an option: ")
+
+    local read = io.read()
+
+    if read == "n" then
+        dofile("./1_Getting_Started/1.1_Chunks/chunks.lua")
+        isRunning = false
+    elseif read == "p" then
+        dofile("../../Lua_5.0/main.lua")
+        isRunning = false
+    else
+        print("\nThis option is not availaible")
+    end
+end

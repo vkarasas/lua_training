@@ -33,8 +33,8 @@ function menu()
     end
 end
 
-function options() 
-    io.write(printTextColored("\nSelect an option: ", colorText))   
+function options()
+    io.write(printTextColored("Select an option: ", colorText))   
     local option = io.read()
 
     if option == "1" then 
