@@ -30,6 +30,12 @@ Before running the examples, make sure Lua is installed on your system.
 - [Download Lua](https://www.lua.org/download.html)
 - [Download Lua 5.0 and Older Versions](https://www.lua.org/ftp/)
 
+To check the installed Lua version:
+
+```bash
+lua -v
+```
+
 ## How to Run
 
 To start the interactive Lua interpreter:
@@ -42,12 +48,6 @@ To execute a Lua script:
 
 ```bash
 lua main.lua
-```
-
-To check the installed Lua version:
-
-```bash
-lua -v
 ```
 
 ## Learning Resources
